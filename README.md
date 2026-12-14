@@ -28,6 +28,15 @@ tool produces contains the game, so keep it to yourself.
 
 ## Quick start
 
+You need your own game dump.
+
+Duke Nukem Collection 1 (World).img
+
+MD5: 927ce485558314b81ea429f415397443
+SHA1: 4800c19bc4434b365c9fcf6192f07976be31b07c
+SHA256: 616c89760482e190548c0213d8bf0edafeb111bacb0194d72012f4567a7923b6
+SHA512: 5216b0bf53f70fd70c676b85c05709552ad30091b1c5bcf691ac82c6d976bd188a74d895f13c90fe285843338a81462f4ef4b1876ec0d7e8de2778d9ba0a6ddb
+
 1. Get `Duke12PortBuilder-windows-x64.zip` or `Duke12PortBuilder-linux-x86_64.tar.gz`
 2. Unpack it and run `Duke12PortBuilder.exe` (Windows) or `./Duke12PortBuilder` (Linux).
 3. Pick your cartridge image and an output folder, choose the targets, and press **Build**.
