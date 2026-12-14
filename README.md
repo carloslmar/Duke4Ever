@@ -50,7 +50,7 @@ SHA512: 5216b0bf53f70fd70c676b85c05709552ad30091b1c5bcf691ac82c6d976bd188a74d895
 
 | Target | Builds on | Needs |
 |---|---|---|
-| `windows` (native) | Linux, Windows, macOS | Python 3.8+ and internet access. Nothing else: no containers, no compiler, no WSL. |
+| `windows` (native) | Linux, Windows | Python 3.8+ and internet access. Nothing else: no containers, no compiler, no WSL. |
 | `linux` | Linux only | Python 3.8+, internet access, and podman or docker. Downloads about 300 MB. |
 | `wsl` (legacy) | Linux | Same as `linux`. |
 
