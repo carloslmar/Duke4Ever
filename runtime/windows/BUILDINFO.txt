@@ -1,0 +1,15 @@
+Prebuilt native Windows runtime for the Duke12 port builder. No game content.
+
+native/ sources sha256: 16815d3342fbb0c417a1e49e175debdeba3dba1c1bd8d78b29fa1fdeddf680d9
+dynarmic: https://github.com/azahar-emu/dynarmic.git @ a46601580d5512d324104f985b5f0209dc980ddc
+toolchain: llvm-mingw 20261202 (llvm-mingw-20261202-ucrt-ubuntu-22.04-x86_64.tar.xz sha256 a6e2251b0e80035795726afe6b8f5be7c095826ff28434188ce18c4b82f0802b)
+SDL: sdl2-compat 2.32.76 (SDL2.dll, SDL3.dll from sdl2-compat-devel-2.32.76-VC.zip)
+Boost headers: 1.86.0
+
+Debian bookworm armhf sysroot (ARM stubs):
+  libc6 2.36-9+deb12u15
+  libc6-dev 2.36-9+deb12u15
+  linux-libc-dev 6.1.194-1
+  libgcc-12-dev 12.2.0-14+deb12u1
+  libgcc-s1 12.2.0-14+deb12u1
+  libsdl2-dev 2.26.5+dfsg-1
