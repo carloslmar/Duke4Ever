@@ -1,6 +1,9 @@
 # Duke4Ever
 Run Duke Nukem 1+2 for Evercade on Windows and Linux. 
 
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/f5a70044-421a-4205-a16d-5f4be7e65222" />
+
+
 AI Disclaimer: Extensive AI use for reverse engineering and building.
 
 Build a PC version of *Duke Nukem 1+2 Remastered* from your own dump of the Evercade
