@@ -26,8 +26,7 @@ tool produces contains the game, so keep it to yourself.
 - **Correct game speed.** Rendering is capped at 60 fps and the game sees a 60 Hz display, so it runs at
   the right speed on high-refresh monitors.
 - **1080p assets.** The runtime selects the Evercade VS asset set.
-- **Minimal change to the game.** The original ARM program runs unmodified except for one instruction
-  (see [The patch](#the-patch)). The encrypted data packs are never decrypted or extracted.
+- **Minimal change to the game.** The original ARM program runs unmodified except for one instruction. The encrypted data packs are never decrypted or extracted.
 
 ## Quick start
 
