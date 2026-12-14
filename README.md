@@ -108,7 +108,6 @@ and every connected pad are merged into it.
 | E / R | L2 / R2 | |
 | Enter | Start | Pause |
 | Backspace, Tab | Select | |
-| F5 / F7 | | Quick save / quick load |
 | Alt+Enter (Windows) | | Toggle fullscreen |
 
 ### Saves and logs
